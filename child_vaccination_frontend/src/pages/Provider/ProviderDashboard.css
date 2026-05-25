@@ -1,0 +1,92 @@
+.provider-dashboard {
+  height: 100vh;
+  /* background-image: url("../../assets/images/B1.avif"); 
+  background-size: cover;
+  background-position: center; */
+}
+
+/* Navbar styling */
+.navbar {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 5px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-weight: bold;
+  font-size: 20px;
+  color: #007b5e;
+}
+
+.menus {
+  margin: 0 10px;
+  font-size: 15px;
+  cursor: pointer;
+  color: #2e4566;
+  border-radius: 15px;
+  padding: 4px 12px;
+  border: 1px solid #2e4566 !important;
+  font-weight: 400;
+  font-family: "Montserrat", sans-serif;
+}
+
+.menus.active,
+.menus:hover {
+  background: #2e4566;
+  color: #fff;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  color: #2e4566;
+  font-weight: 400;
+  font-family: "Montserrat", sans-serif;
+}
+.arrowDown {
+  display: inline-block;
+  top: 2px;
+  position: relative;
+  right: -7px;
+  font-weight: 400;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 140px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+.inerPageManu {
+  -webkit-box-shadow: 0px 6px 5px 0px rgba(46, 69, 102, 0.5);
+  box-shadow: 0px 6px 5px 0px rgba(46, 69, 102, 0.5);
+}
+.dropdown-content button {
+  padding: 10px;
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: white;
+  cursor: pointer;
+  color: #2e4566;
+  font-weight: 400;
+  font-family: "Montserrat", sans-serif;
+}
+
+.dropdown-content button:hover {
+  background-color: #2e4566;
+  color: #fff;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
